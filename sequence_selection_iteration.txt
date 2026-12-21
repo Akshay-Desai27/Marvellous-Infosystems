@@ -1,0 +1,8 @@
+sequence
+execute in given order
+
+selection 
+execute the block based on the condition
+
+iteration
+execute the block of code multiple times 
