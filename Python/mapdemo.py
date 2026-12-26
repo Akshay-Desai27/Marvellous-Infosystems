@@ -1,7 +1,7 @@
 def checkeven(no):
     return (no%2 == 0)
 
-def increment(no):
+def increment(no):  #increment = lambda no : no+1
     return no+1
 
 def main():

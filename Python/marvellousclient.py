@@ -1,0 +1,23 @@
+from marvelloustools import *
+
+checkeven = lambda no : (no % 2 == 0)
+
+increment = lambda no : no+1
+
+addition = lambda a,b : A+B
+
+def main():
+    data = [1,2,3,4,5,6,7,8,9]
+    
+    print("Input data",data)
+    
+    fdata = list(filterX(checkeven, data)) #1st parameter tell waht to do 2nd paramaeter tell on what to work
+    print("Data after filter",fdata)#2,4,6,8
+    
+    mdata = list(mapX(increment,fdata))
+    print("Data after reduce",mdata)#3,5,7,9
+
+    rdata = reduceX(addition, mdata)
+    print("data after reduce",rdata)
+if __name__ == "__main__":
+    main()
